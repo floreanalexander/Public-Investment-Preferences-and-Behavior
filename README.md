@@ -1,4 +1,4 @@
-# Public-Investment-Preferences-and-Behavior
+# Public Investment Preferences and Behavior
 
 ## Repository Outline
 1. README.md - Penjelasan gambaran umum project
