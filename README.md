@@ -30,6 +30,9 @@ Dataset yang dipakai: https://www.kaggle.com/datasets/ankityadav005/financial-tr
 - Vscode
 - Tableau
 
+## Dashboard
+- [Tableau](https://public.tableau.com/shared/Z7ZJ92TZY?:display_count=n&:origin=viz_share_link)
+
 ## Reference
 - [Financial Trends and Behaviour Dataset (Kaggle)](https://faculty.haas.berkeley.edu/odean/papers%20current%20versions/behavior%20of%20individual%20investors.pdf?utm_source=chatgpt.com)
 - [The Behavior of Individual Investors – Barber & Odean (PDF)](https://faculty.haas.berkeley.edu/odean/papers%20current%20versions/behavior%20of%20individual%20investors.pdf?utm_source=chatgpt.com)
