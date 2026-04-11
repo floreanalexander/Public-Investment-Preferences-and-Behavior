@@ -1,37 +1,46 @@
 # Public Investment Preferences and Behavior
 
 ## Repository Outline
-1. README.md - Penjelasan gambaran umum project
-2. public_investment_references_and_behavior.ipynb - Notebook yang berisi pengolahan data dengan python
-3. dataset.csv - Dataset yang akan dianalisa
+1. README.md - Provides an overview of the project, including background, objectives, and methodology.
+2. public_investment_references_and_behavior.ipynb - Jupyter Notebook containing data processing, analysis, and visualization using Python.
+3. dataset.csv - The dataset used for analysis.
 
 ## Problem Background
-Di tengah kondisi ekonomi Indonesia yang tidak stabil menyebabkan banyaknya gelombang PHK dan menurunnya daya beli masyarakat. Situasi ini membuat pengelolaan keuangan menjadi sangat penting. Salah satu cara untuk menjaga kestabilan keuangan adalah dengan berinvestasi. Namun, banyak masyarakat yang masih awam mengenai instrumen investasi yang sesuai dengan kondisi keuangan mereka. Maka dari itu, diperlukan analisis lebih lanjut mengenai preferensi investasi, tujuan keuangan, serta faktor yang memengaruhi keputusan investasi masyarakat.
+In recent years, Indonesia has faced economic instability characterized by widespread layoffs and declining purchasing power. These conditions highlight the importance of effective financial management. Investment serves as one of the key strategies to maintain and grow financial stability.
+
+However, a significant portion of the population lacks sufficient understanding of investment instruments that align with their financial conditions and goals. This gap underscores the need for a comprehensive analysis of public investment preferences, financial objectives, and the factors influencing investment decisions.
 
 ## Project Output
-Output dari project ini adalah Analisis Eksploratif Data (EDA) mengenai perilaku dan preferensi investasi masyarakat menggunakan python serta dashboard visualisasi interaktif yang menampilkan insight utama seperti distribusi instrumen investasi, profil investor, tujuan keuangan, durasi investasi, dan sumber informasi. 
+This project delivers an Exploratory Data Analysis (EDA) of public investment behavior and preferences using Python. In addition, it includes an interactive dashboard designed to present key insights in a clear and accessible manner.
+
+The dashboard highlights:
+- Distribution of investment instruments
+- Investor demographic profiles
+- Financial goals and motivations
+- Investment time horizons
+- Sources of investment information 
 
 ## Data
-Dataset yang dipakai: https://www.kaggle.com/datasets/ankityadav005/financial-trends-and-behaviour. Dataset ini memiliki 24 kolom dan 12000 data, tidak memiliki missing values tetapi banyak data duplikat.
+The dataset used in this project is sourced from Kaggle:
+https://www.kaggle.com/datasets/ankityadav005/financial-trends-and-behaviour. It consists of 24 columns and approximately 12,000 records. While the dataset does not contain missing values, it includes a considerable number of duplicate entries that require preprocessing.
 
 ## Method
-- Analisis deskriptif (mean, distribusi usia, proporsi investor aktif)
-- Visualisasi data (countplot, pie chart, distribusi ranking)
-- Uji statistik (ANOVA untuk melihat perbedaan usia berdasarkan tujuan investasi)
-- Analisis proporsi dan korelasi sederhana antar variabel
+The analysis is conducted using the following approaches:
+- **Descriptive Analysis**: Summary statistics such as mean, age distribution, and proportion of active investors.
+- **Data Visualization**: Count plots, pie charts, and ranking distributions to explore patterns and trends.
+- **Statistical Testing**: ANOVA to examine differences in age across various investment goals.
+- **Correlation and Proportion Analysis**: Evaluation of relationships between key variables
 
 ## Stacks
-- Python
-- Pandas
-- NumPy 
-- Matplotlib & Seaborn 
-- SciPy / Statsmodels (uji statistik ANOVA)
-- Jupyter Notebook (environment analisis)
-- Vscode
-- Tableau
+- Programming Language: Python
+- Data Processing: Pandas, NumPy
+- Data Visualization: Matplotlib, Seaborn
+- Statistical Analysis: SciPy, Statsmodels (ANOVA)
+- Development Environment: Jupyter Notebook, Visual Studio Code
+- Data Visualization Platform: Tableau
 
 ## Dashboard
-- [Tableau](https://public.tableau.com/shared/Z7ZJ92TZY?:display_count=n&:origin=viz_share_link)
+- [Tableau Dashboard](https://public.tableau.com/shared/Z7ZJ92TZY?:display_count=n&:origin=viz_share_link)
 
 ## Reference
 - [Financial Trends and Behaviour Dataset (Kaggle)](https://faculty.haas.berkeley.edu/odean/papers%20current%20versions/behavior%20of%20individual%20investors.pdf?utm_source=chatgpt.com)
