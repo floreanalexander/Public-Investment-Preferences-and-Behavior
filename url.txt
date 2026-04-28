@@ -1,0 +1,2 @@
+URL dataset: https://www.kaggle.com/datasets/ankityadav005/financial-trends-and-behaviour
+URL dashboard: https://public.tableau.com/shared/Z7ZJ92TZY?:display_count=n&:origin=viz_share_link
